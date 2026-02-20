@@ -1,0 +1,80 @@
+{
+  "patientServices": {
+    "title": "Services for Parents",
+    "subtitle": "Comprehensive rehabilitation services for children with developmental challenges",
+    "autism": {
+      "name": "Autism Rehabilitation Program",
+      "description": "Comprehensive behavioral intervention program for children diagnosed with or showing signs of Autism Spectrum Disorder (ASD)",
+      "features": [
+        "Applied Behavior Analysis (ABA)",
+        "Social skills training",
+        "Sensory integration therapy",
+        "Individualized education plans"
+      ]
+    },
+    "adhd": {
+      "name": "ADHD / Attention Deficit Program",
+      "description": "Structured program for children with attention deficit and hyperactivity challenges",
+      "features": [
+        "Cognitive behavioral therapy",
+        "Executive function coaching",
+        "Attention training exercises",
+        "Parent coaching strategies"
+      ]
+    },
+    "speech": {
+      "name": "Speech Therapy (Takhatub)",
+      "description": "Speech and language therapy services delivered in package-based sessions",
+      "features": [
+        "Articulation disorders treatment",
+        "Language delay intervention",
+        "Fluency disorders support",
+        "Voice disorders therapy"
+      ]
+    },
+    "shadow": {
+      "name": "Shadow Teaching",
+      "description": "Dedicated one-on-one classroom support where a trained shadow teacher accompanies the child",
+      "features": [
+        "Academic participation facilitation",
+        "Social interaction support",
+        "Behavioral management",
+        "Gradual independence building"
+      ]
+    }
+  },
+  "facilityServices": {
+    "title": "Services for Businesses",
+    "subtitle": "Consulting and operational services for establishing and managing child care facilities",
+    "setup": {
+      "name": "Center Setup Consulting",
+      "description": "End-to-end consulting for establishing a new child rehabilitation or special needs care center",
+      "features": [
+        "Feasibility studies",
+        "Regulatory compliance guidance",
+        "Licensing support",
+        "Facility design recommendations"
+      ]
+    },
+    "operations": {
+      "name": "Center Operations Management",
+      "description": "Ongoing operational management services for existing or newly established centers",
+      "features": [
+        "Daily operations protocols",
+        "Quality assurance frameworks",
+        "Staff scheduling and management",
+        "Compliance monitoring"
+      ]
+    },
+    "packages": {
+      "name": "Speech Therapy Packages",
+      "description": "White-label speech therapy program packages designed for centers and schools",
+      "features": [
+        "Curriculum design",
+        "Therapist training materials",
+        "Session plan templates",
+        "Progress tracking frameworks"
+      ]
+    }
+  }
+}

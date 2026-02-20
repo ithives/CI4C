@@ -1,0 +1,159 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "forParents": "For Parents",
+    "forBusinesses": "For Businesses",
+    "assessment": "AI Assessment",
+    "blog": "Blog",
+    "about": "About Us",
+    "contact": "Contact"
+  },
+  "language": "العربية",
+  "footer": {
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "newsletter": "Newsletter",
+    "newsletterPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "All rights reserved © CL4C 2026",
+    "brandDescription": "Pediatric rehabilitation and special needs care solutions.",
+    "contactTitle": "Contact",
+    "whatsappSupport": "WhatsApp Support"
+  },
+  "cta": {
+    "getAssessment": "Get Assessment",
+    "ourServices": "Our Services",
+    "learnMore": "Learn More",
+    "startIntake": "Start Intake Form",
+    "contactUs": "Contact Us",
+    "whatsapp": "Chat on WhatsApp",
+    "startAssessment": "Start Assessment",
+    "patientIntake": "Patient Intake Form",
+    "aiAssessment": "AI Assessment",
+    "exploreServices": "Explore Services",
+    "submitInquiry": "Submit Inquiry",
+    "backToServices": "← Back to Services",
+    "backToHome": "← Back to Home",
+    "backToBlog": "← Back to Blog",
+    "getStarted": "Get Started",
+    "readyToStart": "Ready to Get Started?",
+    "inquirePartnership": "Inquire About Partnership"
+  },
+  "labels": {
+    "keyFeatures": "Key Features:",
+    "includes": "Includes:",
+    "questions": "Questions?",
+    "directContact": "Direct Contact",
+    "getInTouch": "Get in Touch",
+    "ourLocations": "Our Locations",
+    "sendMessage": "Send us a Message",
+    "howItWorks": "How It Works",
+    "targetAgeRange": "Target Age Range",
+    "sessionFormat": "Session Format",
+    "whatsIncluded": "What's Included",
+    "ourProcess": "Our Process",
+    "idealFor": "Ideal For",
+    "relatedPosts": "Related Posts",
+    "shareOn": "Share this article",
+    "needSupport": "Need Professional Support?",
+    "reviewInfo": "Review Your Information",
+    "thankYou": "Thank You!",
+    "phone": "Phone",
+    "email": "Email"
+  },
+  "home": {
+    "heroTitle": "Supporting Your Child's Development",
+    "heroDescription": "Comprehensive rehabilitation and assessment services for children with developmental challenges.",
+    "whyChoose": "Why Choose CL4C?",
+    "servicesTitle": "Our Services",
+    "features": {
+      "compassion": { "title": "Compassionate Care", "description": "Child-centered approach with family involvement" },
+      "expert": { "title": "Expert Team", "description": "Qualified specialists in pediatric rehabilitation" },
+      "quick": { "title": "Quick Assessment", "description": "AI-powered preliminary screening in minutes" }
+    },
+    "forParents": {
+      "title": "For Parents & Caregivers",
+      "description": "Direct rehabilitation services for children with developmental challenges including autism, ADHD, speech therapy, and classroom support."
+    },
+    "forBusiness": {
+      "title": "For Businesses & Schools",
+      "description": "Consulting and operational services for establishing and managing child care facilities and school partnerships."
+    },
+    "ctaTitle": "Ready to Get Started?",
+    "ctaDescription": "Take our AI-powered assessment or fill out an intake form to begin your journey with CL4C."
+  },
+  "about": {
+    "title": "About CL4C",
+    "subtitle": "Dedicated to supporting children's development and family well-being",
+    "mission": { "title": "Our Mission", "description": "To provide comprehensive, evidence-based rehabilitation services and consulting for children with developmental challenges and their families." },
+    "vision": { "title": "Our Vision", "description": "To be the leading provider of pediatric rehabilitation services in the region, recognized for clinical excellence and family-centered care." },
+    "values": { "title": "Our Values", "description": "Compassion, integrity, excellence, collaboration, and respect for the unique needs of every child and family we serve." },
+    "storyTitle": "Our Story",
+    "storyP1": "CL4C was founded with a simple mission: to bridge the gap between families seeking support for their children's developmental challenges and qualified professionals who can provide evidence-based interventions.",
+    "storyP2": "Over the years, we've grown to serve hundreds of families and partnered with schools and organizations across the region. Our team of specialists brings decades of combined experience in pediatric rehabilitation, special education, and behavioral intervention.",
+    "storyP3": "Today, we continue to innovate by integrating AI-powered assessment tools, expanding our service offerings, and maintaining our commitment to excellence and family-centered care.",
+    "teamTitle": "Our Team",
+    "team": [
+      { "name": "Dr. Sarah Ahmed", "role": "Clinical Director", "specialty": "Autism Spectrum Disorder" },
+      { "name": "Mohammed Al-Rashid", "role": "Operations Manager", "specialty": "Center Management" },
+      { "name": "Fatima Al-Saud", "role": "Lead Therapist", "specialty": "Speech & Language" },
+      { "name": "Ahmed Al-Faisal", "role": "Special Education Consultant", "specialty": "ADHD & Behavioral" }
+    ],
+    "stats": {
+      "families": "Families Served",
+      "specialists": "Qualified Specialists",
+      "experience": "Years Experience",
+      "centers": "Service Centers"
+    }
+  },
+  "serviceDetail": {
+    "howItWorks": "How It Works",
+    "steps": {
+      "assessment": { "title": "1. Initial Assessment", "description": "We conduct a comprehensive evaluation to understand your child's needs and goals." },
+      "plan": { "title": "2. Personalized Plan", "description": "Our specialists develop a customized intervention plan tailored to your child." },
+      "sessions": { "title": "3. Regular Sessions", "description": "Consistent, evidence-based therapy sessions with progress monitoring." },
+      "family": { "title": "4. Family Involvement", "description": "We partner with families to ensure continuity of care at home and school." }
+    },
+    "targetAge": "2-12 years old (sessions can be adapted for older children)",
+    "sessionFormatDesc": "Individual and group sessions available based on your child's needs and preferences.",
+    "sidebarReady": "Ready to begin? Choose your preferred next step.",
+    "contactSpecialist": "Contact us to speak with a specialist about this service."
+  },
+  "facilityDetail": {
+    "processSteps": {
+      "consultation": { "title": "1. Consultation", "description": "We meet with your team to understand your organization's needs, goals, and current capacity." },
+      "assessment": { "title": "2. Assessment", "description": "Comprehensive evaluation of your facility, operations, and requirements for the service." },
+      "implementation": { "title": "3. Implementation", "description": "Customized rollout plan with staff training, resource provision, and ongoing support." },
+      "monitoring": { "title": "4. Monitoring & Support", "description": "Regular check-ins, performance metrics, and continuous improvement recommendations." }
+    },
+    "idealFor": [
+      "New and existing child care centers",
+      "Private and public schools",
+      "Healthcare facilities with pediatric services",
+      "Organizations seeking to expand special needs services"
+    ],
+    "sidebarInterested": "Interested in this service? Let's discuss how we can support your organization.",
+    "speakBizDev": "Speak with our business development team."
+  },
+  "facilityServices": {
+    "schoolPartnership": {
+      "title": "School Partnerships",
+      "description": "Partner with CL4C to embed qualified therapists, shadow teachers, and special education consultants within your school environment. We provide comprehensive support for students with developmental challenges while maintaining seamless integration with your existing programs.",
+      "features": [
+        "Needs assessment and staff deployment",
+        "Progress monitoring and reporting",
+        "Parent communication channels",
+        "Professional development for school staff"
+      ]
+    },
+    "ctaTitle": "Ready to Expand Your Services?",
+    "ctaDescription": "Fill out our inquiry form to discuss how CL4C can support your organization."
+  },
+  "patientServices": {
+    "ctaTitle": "Ready to Get Started?",
+    "ctaDescription": "Choose your service and begin your journey with CL4C today."
+  }
+}

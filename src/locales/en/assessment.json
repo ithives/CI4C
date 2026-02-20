@@ -1,0 +1,44 @@
+{
+  "title": "AI Child Assessment",
+  "subtitle": "Get a preliminary screening for your child's developmental needs",
+  "disclaimer": "This is a preliminary screening tool and does not constitute a medical diagnosis. Please consult with qualified medical professionals for formal evaluation.",
+  "intro": {
+    "heading": "Welcome to CL4C Assessment",
+    "description": "Our AI-powered assessment tool helps identify potential developmental areas that may benefit from intervention. Answer a few questions about your child, and we'll provide personalized recommendations.",
+    "startButton": "Start Assessment"
+  },
+  "chat": {
+    "placeholder": "Type your response here...",
+    "send": "Send",
+    "typing": "CL4C is typing...",
+    "error": "An error occurred. Please try again."
+  },
+  "completion": {
+    "heading": "Assessment Complete",
+    "description": "Based on your responses, here are our findings and recommendations:",
+    "downloadReport": "Download Report",
+    "recommendedServices": "Recommended Services",
+    "concerns": "Areas of Concern"
+  },
+  "howItWorks": "How It Works",
+  "steps": [
+    "Answer questions about your child's development",
+    "Our AI analyzes your responses",
+    "Receive personalized service recommendations",
+    "Download your assessment report"
+  ],
+  "results": {
+    "communication": { "title": "Communication", "description": "Limited verbal expression and difficulty following complex instructions" },
+    "language": { "title": "Language Development", "description": "Speech delay with limited vocabulary for age" },
+    "speechTherapy": { "title": "Speech Therapy (Takhatub)", "description": "Highly recommended for addressing speech and language delays" },
+    "autismProgram": { "title": "Autism Rehabilitation Program", "description": "Consider for comprehensive developmental support" }
+  },
+  "domains": {
+    "communication": "Communication",
+    "socialSkills": "Social Skills",
+    "motorSkills": "Motor Skills",
+    "behavior": "Behavior",
+    "dailyLiving": "Daily Living Skills",
+    "attention": "Attention & Focus"
+  }
+}
