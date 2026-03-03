@@ -1,0 +1,39 @@
+{
+  "title": "Find the Right Care Provider",
+  "subtitle": "Browse our network of approved facilities, schools, clinics, and specialists",
+  "searchPlaceholder": "Search by name or service...",
+  "filterByType": "Provider Type",
+  "filterByCity": "City",
+  "filterByService": "Service",
+  "allTypes": "All Types",
+  "allCities": "All Cities",
+  "allServices": "All Services",
+  "resultsCount": "{{count}} providers found",
+  "noResults": "No providers match your filters.",
+  "clearFilters": "Clear Filters",
+  "viewProfile": "View Profile",
+  "contactProvider": "Contact Provider",
+  "rating": "Rating",
+  "reviews": "reviews",
+  "servicesOffered": "Services Offered",
+  "location": "Location",
+  "providerTypes": {
+    "school": "School",
+    "hospital": "Hospital",
+    "clinic": "Clinic",
+    "rehabilitation_center": "Rehabilitation Center",
+    "individual_therapist": "Individual Therapist",
+    "home_care": "Home Care",
+    "training_center": "Training Center"
+  },
+  "profile": {
+    "about": "About",
+    "services": "Services",
+    "location": "Location",
+    "contact": "Contact",
+    "credentials": "Credentials & Certifications",
+    "gallery": "Gallery",
+    "requestAppointment": "Request Appointment",
+    "sendMessage": "Send Message"
+  }
+}

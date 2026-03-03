@@ -1,0 +1,75 @@
+{
+  "patients": {
+    "title": "إدارة المرضى",
+    "subtitle": "مراجعة وقبول طلبات القبول",
+    "columns": {
+      "childName": "اسم الطفل",
+      "guardianName": "ولي الأمر",
+      "submittedAt": "تاريخ التقديم",
+      "status": "الحالة",
+      "documents": "الوثائق",
+      "actions": "الإجراءات"
+    },
+    "approveConfirm": "هل تريد قبول طلب القبول هذا؟",
+    "rejectConfirm": "هل تريد رفض طلب القبول هذا؟",
+    "rejectReason": "سبب الرفض (اختياري)",
+    "approved": "تم قبول طلب القبول بنجاح.",
+    "rejected": "تم رفض طلب القبول.",
+    "noDocuments": "لم يتم رفع وثائق"
+  },
+  "providers": {
+    "title": "إدارة المزودين",
+    "subtitle": "مراجعة وقبول تسجيلات مزودي الخدمة",
+    "columns": {
+      "name": "المؤسسة",
+      "type": "النوع",
+      "city": "المدينة",
+      "submittedAt": "تاريخ التقديم",
+      "status": "الحالة",
+      "actions": "الإجراءات"
+    },
+    "approveConfirm": "هل تريد قبول هذا المزود؟ سيظهر في المعرض العام.",
+    "rejectConfirm": "هل تريد رفض تسجيل هذا المزود؟",
+    "rejectReason": "سبب الرفض (اختياري)",
+    "approved": "تم قبول المزود ونشره في المعرض.",
+    "rejected": "تم رفض تسجيل المزود."
+  },
+  "invitations": {
+    "title": "دعوات المزودين",
+    "subtitle": "ادعُ المرافق والأطباء للانضمام إلى CL4C",
+    "sendInvite": "إرسال دعوة",
+    "form": {
+      "name": "اسم المزود / المؤسسة",
+      "email": "البريد الإلكتروني",
+      "type": "نوع المزود",
+      "send": "إرسال الدعوة",
+      "sending": "جارٍ الإرسال...",
+      "successMessage": "تم إرسال الدعوة بنجاح إلى {{email}}"
+    },
+    "columns": {
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "type": "النوع",
+      "sentAt": "تاريخ الإرسال",
+      "expiresAt": "تاريخ الانتهاء",
+      "status": "الحالة"
+    },
+    "statuses": {
+      "pending": "معلقة",
+      "accepted": "مقبولة",
+      "expired": "منتهية"
+    },
+    "resend": "إعادة الإرسال",
+    "copyLink": "نسخ الرابط",
+    "linkCopied": "تم نسخ الرابط!"
+  },
+  "gallery": {
+    "title": "إدارة المعرض",
+    "subtitle": "تنظيم وإدارة دليل المزودين العام",
+    "published": "منشور",
+    "unpublished": "غير منشور",
+    "publish": "نشر",
+    "unpublish": "إلغاء النشر",
+    "featuredToggle": "مميز"
+  }
+}

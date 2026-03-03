@@ -1,0 +1,39 @@
+{
+  "title": "ابحث عن مزود الرعاية المناسب",
+  "subtitle": "تصفح شبكتنا من المرافق والمدارس والعيادات والمتخصصين المعتمدين",
+  "searchPlaceholder": "البحث بالاسم أو الخدمة...",
+  "filterByType": "نوع المزود",
+  "filterByCity": "المدينة",
+  "filterByService": "الخدمة",
+  "allTypes": "جميع الأنواع",
+  "allCities": "جميع المدن",
+  "allServices": "جميع الخدمات",
+  "resultsCount": "{{count}} مزود تم العثور عليه",
+  "noResults": "لا يوجد مزودون يطابقون فلاتر البحث.",
+  "clearFilters": "مسح الفلاتر",
+  "viewProfile": "عرض الملف",
+  "contactProvider": "تواصل مع المزود",
+  "rating": "التقييم",
+  "reviews": "تقييمات",
+  "servicesOffered": "الخدمات المقدمة",
+  "location": "الموقع",
+  "providerTypes": {
+    "school": "مدرسة",
+    "hospital": "مستشفى",
+    "clinic": "عيادة",
+    "rehabilitation_center": "مركز تأهيل",
+    "individual_therapist": "معالج فردي",
+    "home_care": "رعاية منزلية",
+    "training_center": "مركز تدريب"
+  },
+  "profile": {
+    "about": "عن المزود",
+    "services": "الخدمات",
+    "location": "الموقع",
+    "contact": "التواصل",
+    "credentials": "المؤهلات والشهادات",
+    "gallery": "معرض الصور",
+    "requestAppointment": "طلب موعد",
+    "sendMessage": "إرسال رسالة"
+  }
+}

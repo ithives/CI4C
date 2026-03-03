@@ -1,0 +1,69 @@
+{
+  "patient": {
+    "title": "لوحة تحكم المريض",
+    "welcome": "مرحباً بك في بوابة المريض",
+    "intakeStatus": "حالة القبول",
+    "intakeStatusDesc": "حالة مراجعة نموذج القبول",
+    "noIntake": "لم تقدم نموذج القبول بعد.",
+    "startIntake": "ابدأ نموذج القبول",
+    "documents": "وثائقي",
+    "noDocuments": "لم يتم رفع أي وثائق بعد.",
+    "uploadDocument": "رفع وثيقة",
+    "assessments": "تقييماتي",
+    "noAssessments": "لم يتم إجراء أي تقييمات بعد.",
+    "startAssessment": "ابدأ التقييم الذكي",
+    "recentActivity": "النشاط الأخير",
+    "profile": "ملفي الشخصي",
+    "status": {
+      "pending": "قيد المراجعة",
+      "approved": "مقبول",
+      "rejected": "مرفوض",
+      "notSubmitted": "لم يُقدَّم"
+    }
+  },
+  "provider": {
+    "title": "لوحة تحكم المزود",
+    "welcome": "مرحباً بك في بوابة المزود",
+    "approvalStatus": "حالة الموافقة",
+    "profileStatus": "حالة الملف",
+    "notOnboarded": "أكمل التسجيل للظهور في المعرض.",
+    "completeOnboarding": "أكمل التسجيل",
+    "myServices": "خدماتي",
+    "myDocuments": "الوثائق والمؤهلات",
+    "galleryPreview": "قائمتك في المعرض"
+  },
+  "admin": {
+    "title": "لوحة تحكم الإدارة",
+    "welcome": "نظرة عامة على المنصة",
+    "pendingPatients": "المرضى المعلقون",
+    "pendingProviders": "المزودون المعلقون",
+    "activeInvitations": "الدعوات النشطة",
+    "totalUsers": "إجمالي المستخدمين",
+    "totalProviders": "إجمالي المزودين",
+    "totalPatients": "إجمالي المرضى",
+    "recentActivity": "النشاط الأخير",
+    "pendingApprovals": "الموافقات المعلقة",
+    "noApprovals": "لا توجد موافقات معلقة في الوقت الحالي.",
+    "viewAll": "عرض الكل"
+  },
+  "common": {
+    "submittedOn": "قُدِّم في",
+    "reviewedOn": "راجَع في",
+    "status": "الحالة",
+    "actions": "الإجراءات",
+    "approve": "موافقة",
+    "reject": "رفض",
+    "review": "مراجعة",
+    "viewDetails": "عرض التفاصيل",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "back": "رجوع",
+    "next": "التالي",
+    "submit": "إرسال",
+    "loading": "جارٍ التحميل...",
+    "noData": "لا توجد بيانات"
+  }
+}

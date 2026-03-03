@@ -1,0 +1,75 @@
+{
+  "patients": {
+    "title": "Patient Management",
+    "subtitle": "Review and approve patient intake submissions",
+    "columns": {
+      "childName": "Child Name",
+      "guardianName": "Guardian",
+      "submittedAt": "Submitted",
+      "status": "Status",
+      "documents": "Docs",
+      "actions": "Actions"
+    },
+    "approveConfirm": "Approve this patient intake?",
+    "rejectConfirm": "Reject this patient intake?",
+    "rejectReason": "Reason for rejection (optional)",
+    "approved": "Patient intake approved successfully.",
+    "rejected": "Patient intake rejected.",
+    "noDocuments": "No documents uploaded"
+  },
+  "providers": {
+    "title": "Provider Management",
+    "subtitle": "Review and approve provider registrations",
+    "columns": {
+      "name": "Organization",
+      "type": "Type",
+      "city": "City",
+      "submittedAt": "Submitted",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "approveConfirm": "Approve this provider? They will appear in the public gallery.",
+    "rejectConfirm": "Reject this provider registration?",
+    "rejectReason": "Reason for rejection (optional)",
+    "approved": "Provider approved and published to gallery.",
+    "rejected": "Provider registration rejected."
+  },
+  "invitations": {
+    "title": "Provider Invitations",
+    "subtitle": "Invite facilities and doctors to join CL4C",
+    "sendInvite": "Send Invitation",
+    "form": {
+      "name": "Provider Name / Organization",
+      "email": "Email Address",
+      "type": "Provider Type",
+      "send": "Send Invitation",
+      "sending": "Sending...",
+      "successMessage": "Invitation sent successfully to {{email}}"
+    },
+    "columns": {
+      "name": "Name",
+      "email": "Email",
+      "type": "Type",
+      "sentAt": "Sent",
+      "expiresAt": "Expires",
+      "status": "Status"
+    },
+    "statuses": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "expired": "Expired"
+    },
+    "resend": "Resend",
+    "copyLink": "Copy Link",
+    "linkCopied": "Link copied!"
+  },
+  "gallery": {
+    "title": "Gallery Management",
+    "subtitle": "Curate and manage the public provider directory",
+    "published": "Published",
+    "unpublished": "Unpublished",
+    "publish": "Publish",
+    "unpublish": "Unpublish",
+    "featuredToggle": "Featured"
+  }
+}

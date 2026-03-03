@@ -1,0 +1,69 @@
+{
+  "patient": {
+    "title": "Patient Dashboard",
+    "welcome": "Welcome to your patient portal",
+    "intakeStatus": "Intake Status",
+    "intakeStatusDesc": "Your intake form review status",
+    "noIntake": "You haven't submitted an intake form yet.",
+    "startIntake": "Start Intake Form",
+    "documents": "My Documents",
+    "noDocuments": "No documents uploaded yet.",
+    "uploadDocument": "Upload Document",
+    "assessments": "My Assessments",
+    "noAssessments": "No assessments completed yet.",
+    "startAssessment": "Start AI Assessment",
+    "recentActivity": "Recent Activity",
+    "profile": "My Profile",
+    "status": {
+      "pending": "Pending Review",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "notSubmitted": "Not Submitted"
+    }
+  },
+  "provider": {
+    "title": "Provider Dashboard",
+    "welcome": "Welcome to your provider portal",
+    "approvalStatus": "Approval Status",
+    "profileStatus": "Profile Status",
+    "notOnboarded": "Complete your onboarding to appear in the gallery.",
+    "completeOnboarding": "Complete Onboarding",
+    "myServices": "My Services",
+    "myDocuments": "Credentials",
+    "galleryPreview": "Your Gallery Listing"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "welcome": "Platform Overview",
+    "pendingPatients": "Pending Patients",
+    "pendingProviders": "Pending Providers",
+    "activeInvitations": "Active Invitations",
+    "totalUsers": "Total Users",
+    "totalProviders": "Total Providers",
+    "totalPatients": "Total Patients",
+    "recentActivity": "Recent Activity",
+    "pendingApprovals": "Pending Approvals",
+    "noApprovals": "No pending approvals at this time.",
+    "viewAll": "View All"
+  },
+  "common": {
+    "submittedOn": "Submitted on",
+    "reviewedOn": "Reviewed on",
+    "status": "Status",
+    "actions": "Actions",
+    "approve": "Approve",
+    "reject": "Reject",
+    "review": "Review",
+    "viewDetails": "View Details",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "noData": "No data available"
+  }
+}
